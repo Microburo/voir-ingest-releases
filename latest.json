@@ -1,0 +1,6 @@
+{
+  "build": 35,
+  "version": "0.1.35",
+  "url": "https://raw.githubusercontent.com/Microburo/voir-ingest-releases/main/VOIR-Ingest-35.zip",
+  "notes": "Cloudinary : vidéos rangées dans le dossier du réal, sous leur titre"
+}
